@@ -1,24 +1,49 @@
-<h1 align="center">Hi 👋, I'm Shivam Panchal</h1>
-<h3 align="center">Senior Integrations Engineer | .NET & Azure Developer from India</h3>
+<h1 align="center">Shivam Panchal</h1>
+<p align="center">Senior Integrations Engineer · .NET &amp; Azure · composable commerce</p>
 
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=cvam29&label=Profile%20views&color=0e75b6&style=flat" alt="cvam29" /> </p>
-
-- 🔭 I build and maintain **enterprise integrations** and cloud services with **C#, .NET Core, and Azure Functions**
-
-- 🌱 I'm currently sharpening my skills in **React** and modern front-end development
-
-- 💬 Ask me about **C# .NET Core, Azure, and system integrations**
-
-- 👨‍💻 Explore my projects at [cvam29.github.io](https://cvam29.github.io)
-
-- 📫 How to reach me: **cvam.jnv@gmail.com**
-
-- ⚡ Fun fact: **I use Dark mode because light attracts bugs 😜**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/cvam29/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="cvam29" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/cvam29/">LinkedIn</a> ·
+  <a href="https://cvam29.github.io">Portfolio</a> ·
+  <a href="mailto:cvam.jnv@gmail.com">Email</a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://graphql.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" alt="graphql" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+---
+
+I build and run the backend of a production headless commerce platform: a .NET 10 isolated-worker Azure Functions estate behind API Management, fronted by a Next.js storefront, with commercetools as the system of record.
+
+Most of my day is the unglamorous part of e-commerce: payments that must settle exactly once, carts that race, search indexes that drift, and an Azure bill that wants trimming. I like it that way.
+
+## What I work on
+
+- **Checkout and payments.** Adyen webhooks, split-tender with loyalty points, refunds that survive partial failure, 3DS edge cases on mobile.
+- **commercetools integrations.** Carts, orders, discounts, custom types, Merchant Center custom apps. Update actions and 409 handling, never read-modify-replace.
+- **Azure platform work.** Functions on .NET 10 isolated, APIM, Service Bus, Key Vault via managed identity, Terraform for all of it. Migrated the estate off in-process .NET and retired two legacy environments.
+- **Search and content.** Algolia indexing pipelines, Contentstack GraphQL, product feeds for Google Merchant Center.
+- **Auth.** DPoP-bound tokens (RS256 proofs, AES-GCM refresh tokens, JWKS rotation) replacing a legacy session model.
+- **Production debugging.** App Insights and KQL, APIM traces, Cloudflare WAF rules. Finding the real cause before touching code.
+
+## Selected repositories
+
+| Repo | What it is |
+|---|---|
+| [MACH](https://github.com/cvam29/MACH) | Portfolio-grade MACH reference: microservices, API-first, cloud-native, headless |
+| [Commerectools-Adyen-Refund-App](https://github.com/cvam29/Commerectools-Adyen-Refund-App) | Failure-resilient refund platform for commercetools orders paid via Adyen |
+| [DPoP](https://github.com/cvam29/DPoP) · [DPoP-POC](https://github.com/cvam29/DPoP-POC) | Demonstrating Proof-of-Possession token binding, server (C#) and client (TypeScript) |
+| [FeatureFlags.Sample](https://github.com/cvam29/FeatureFlags.Sample) | Azure Functions with Microsoft Feature Management |
+| [ResponseCompressionPOC](https://github.com/cvam29/ResponseCompressionPOC) | Response compression for in-process Azure Functions |
+| [biodata-builder](https://github.com/cvam29/biodata-builder) | Privacy-first React app, runs entirely in the browser |
+
+## Stack
+
+**Core:** C# · .NET 10 · Azure Functions · ASP.NET Core · xUnit
+**Commerce:** commercetools · Adyen · Algolia · Contentstack · NetSuite integrations
+**Cloud:** Azure (APIM, Service Bus, Key Vault, App Insights, SQL) · Terraform · Cloudflare
+**Also:** TypeScript · Next.js · React · GraphQL · Python · Playwright
+
+## How I work
+
+- Smallest correct diff. If the change feels large, the plan is wrong.
+- Failing test first, then the fix.
+- Timeouts, cancellation, retries with jitter on every outbound call.
+- Correlation ids on logs, no PII in them.
+- Evidence before claims. "Should work" is not done.
