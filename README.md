@@ -27,7 +27,7 @@ Most of my day is the unglamorous part of e-commerce: payments that must settle 
 | Repo | What it is |
 |---|---|
 | [MACH](https://github.com/cvam29/MACH) | Portfolio-grade MACH reference: microservices, API-first, cloud-native, headless |
-| [Commerectools-Adyen-Refund-App](https://github.com/cvam29/Commerectools-Adyen-Refund-App) | Failure-resilient refund platform for commercetools orders paid via Adyen |
+| [commercetools-adyen-refund-app](https://github.com/cvam29/commercetools-adyen-refund-app) | Failure-resilient refund platform for commercetools orders paid via Adyen |
 | [DPoP](https://github.com/cvam29/DPoP) · [DPoP-POC](https://github.com/cvam29/DPoP-POC) | Demonstrating Proof-of-Possession token binding, server (C#) and client (TypeScript) |
 | [FeatureFlags.Sample](https://github.com/cvam29/FeatureFlags.Sample) | Azure Functions with Microsoft Feature Management |
 | [ResponseCompressionPOC](https://github.com/cvam29/ResponseCompressionPOC) | Response compression for in-process Azure Functions |
